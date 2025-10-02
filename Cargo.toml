@@ -1,0 +1,10 @@
+[package]
+name = "anyanymap"
+version = "0.1.0"
+edition = "2024"
+authors = ["Caleb Couch <caleb@orange.me>"]
+description = "Macro for building any Type Map with a standard interface"
+license = "BSD-3-Clause"
+repository = "https://github.com/ramp-stack/anyanymap"
+
+[dependencies]
