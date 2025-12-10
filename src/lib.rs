@@ -1,8 +1,8 @@
 #[macro_export]
 macro_rules! Map {
-    ($n:ident: $($a:path),+) => {Map!($n: $(($a), )+);};
-    ($n:ident: $($a:ident),+) => {Map!($n: $(($a), )+);};
-    ($n:ident: $(($($a:tt)+)),+) => {Map!($n: $(($($a)+)),+,);};
+    ($n:ident: $($a:path),+) => {$crate::Map!($n: $(($a), )+);};
+    ($n:ident: $($a:ident),+) => {$crate::Map!($n: $(($a), )+);};
+    ($n:ident: $(($($a:tt)+)),+) => {$crate::Map!($n: $(($($a)+)),+,);};
     ($n:ident: $(($($a:tt)+)),+,) => {
         #[derive(Default)]
         pub struct $n(std::collections::HashMap<std::any::TypeId, Box<dyn std::any::Any $(+$($a)+)+>>);
